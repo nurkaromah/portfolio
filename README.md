@@ -21,27 +21,27 @@ The core technologies and tools I utilize to process data across the entire pipe
 ### 1. Global Layoffs Data Cleaning & EDA
 - Description: A data analysis project focused on cleaning global layoffs data and performing Exploratory Data Analysis (EDA) to identify patterns and underlying trends.
 - Technologies: Python, Data Cleaning, EDA.
-- Code Link: [View Repository](https://github.com[your-username]/global-layoffs-project)
+- Code Link: [View Repository](https://github.com/nurkaromah/Global-Layoffs-Data-Cleaning-and-EDA)
 
 ### 2. AWS Medallion E-commerce Pipeline
 - Description: An e-commerce data pipeline project exploring Medallion Architecture and cloud-based data engineering workflows using AWS services.
 - Technologies: AWS, ETL, Data Pipeline.
-- Code Link: [View Repository](https://github.com[your-username]/aws-medallion-ecommerce)
+- Code Link: [View Repository](https://github.com/nurkaromah/aws-medallion-ecommerce-pipeline)
 
 ### 3. E-commerce ETL Data Warehouse
 - Description: An ETL and data warehouse project designed to transform raw e-commerce data into a highly structured format optimized for analytical queries.
 - Technologies: ETL, SQL, Data Warehouse.
-- Code Link: [View Repository](https://github.com[your-username]/ecommerce-etl-warehouse)
+- Code Link: [View Repository](https://github.com/nurkaromah/ecommerce-etl-warehouse)
 
 ### 4. Mini Data Warehouse Project
 - Description: A localized data warehouse project built to practice advanced data modeling techniques, pipeline orchestration, and relational database management concepts.
 - Technologies: Data Warehouse, SQL, Database.
-- Code Link: [View Repository](https://github.com[your-username]/mini-data-warehouse)
+- Code Link: [View Repository](https://github.com/nurkaromah/mini-data-warehouse)
 
 ### 5. CSV Data Cleaning
 - Description: A foundational data preprocessing project focused on auditing, restructuring, and formatting raw CSV datasets for downstream analytical workflows.
 - Technologies: Python, CSV, Data Cleaning.
-- Code Link: [View Repository](https://github.com[your-username]/csv-data-cleaning)
+- Code Link: [View Repository](https://github.com/nurkaromah/csv-data-cleaning)
 
 ### 6. Bike Sales Dashboard
 - Description: An interactive Excel dashboard analyzing customer demographics, income groups, commute distances, and their overall impact on bike purchasing behavior.

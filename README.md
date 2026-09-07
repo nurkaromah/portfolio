@@ -56,6 +56,6 @@ The core technologies and tools I utilize to process data across the entire pipe
 ## Contact Information
 I am always open to discussing data-driven projects, collaborative opportunities, or full-time roles.
 
-- LinkedIn: https://linkedin.com
-- Email: your-email@email.com
+- LinkedIn: www.linkedin.com/in/siti-nurkaromah
+- Email: snurkamah1@gmail.com
 - Contact Form: Please feel free to reach out via the contact form on my live portfolio website.

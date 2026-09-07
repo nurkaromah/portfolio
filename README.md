@@ -31,22 +31,21 @@ The core technologies and tools I utilize to process data across the entire pipe
 ### 3. E-commerce ETL Data Warehouse
 - Description: An ETL and data warehouse project designed to transform raw e-commerce data into a highly structured format optimized for analytical queries.
 - Technologies: ETL, SQL, Data Warehouse.
-- Code Link: [View Repository](https://github.com/nurkaromah/ecommerce-etl-warehouse)
+- Code Link: [View Repository](https://github.com/nurkaromah/ecommerce-etl-datawarehouse)
 
 ### 4. Mini Data Warehouse Project
 - Description: A localized data warehouse project built to practice advanced data modeling techniques, pipeline orchestration, and relational database management concepts.
 - Technologies: Data Warehouse, SQL, Database.
-- Code Link: [View Repository](https://github.com/nurkaromah/mini-data-warehouse)
+- Code Link: [View Repository](https://github.com/nurkaromah/mini-data-warehouse-project)
 
 ### 5. CSV Data Cleaning
 - Description: A foundational data preprocessing project focused on auditing, restructuring, and formatting raw CSV datasets for downstream analytical workflows.
 - Technologies: Python, CSV, Data Cleaning.
-- Code Link: [View Repository](https://github.com/nurkaromah/csv-data-cleaning)
+- Code Link: [View Repository](https://github.com/nurkaromah/csv-data-cleaning-sed)
 
 ### 6. Bike Sales Dashboard
 - Description: An interactive Excel dashboard analyzing customer demographics, income groups, commute distances, and their overall impact on bike purchasing behavior.
 - Technologies: Excel, Pivot Table, Data Cleaning, Dashboard, Visualization.
-- Dashboard Link: [View Live Project / Spreadsheet](https://your-dashboard-link-here.com)
 
 ### 7. Upcoming Tableau Analytics Project (In Progress)
 - Description: An advanced data visualization and dashboard design project currently in development to deepen business intelligence capabilities and executive reporting.

@@ -1285,3 +1285,42 @@ body.dark .learning-icon {
     }
 
 }
+
+/* =========================
+   PROJECTS GRID - NEW LAYOUT
+========================= */
+
+/* Buat area Projects lebih lebar */
+#projects {
+    max-width: none;
+}
+
+#projects .section-title,
+#projects .projects-container {
+    max-width: 1500px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+
+/* Desktop: 4 project per baris */
+#projects .projects-container {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+}
+
+/* Layar sangat lebar: 5 project per baris */
+@media (min-width: 1600px) {
+    #projects .projects-container {
+        grid-template-columns: repeat(5, minmax(0, 1fr));
+    }
+}
+
+/* Tablet dan HP: 2 project per baris */
+@media (max-width: 900px) {
+    #projects .projects-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+}
